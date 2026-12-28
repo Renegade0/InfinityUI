@@ -15252,6 +15252,13 @@ menu
 		text lua "rgString('GIVE_GOLD_LABEL')"
 		action		"C:AddGold(cheatGoldAmt)"
 	}
+	label 
+	{
+		bam 'rgdbuts1'
+		sequence lua "RgUISkin"
+		ScaleToClip
+		area 22 510 166 46
+	}
 	edit
 	{
 		area		28 521 154 24
@@ -15259,6 +15266,15 @@ menu
 		text style	"edit"
 		maxlines	1
 		fill            112 111 111 64
+	}
+
+
+	label
+	{
+		bam 'rgdbuts1'
+		sequence lua "RgUISkin"
+		ScaleToClip
+		area 22 560 166 46
 	}
 
 
@@ -53504,6 +53520,7 @@ menu
 				bam		rgdbuts1
 				ScaleToClip
 				frame lua "currentCellCheck(2)"
+				sequence lua "RgUISkin"
 				text "PLAY_IMPORT_BUTTON"
 				text style "button"
 				pad 8 2 8 2
@@ -53802,8 +53819,9 @@ menu
 		name "rgImportBackButton"
 		on escape
 		area 532 1006 300 64
-		bam		rgdmbut1
+		bam		rgdmbut2
 		ScaleToClip
+		sequence lua "RgUISkin"
 		align center center
 		text style "button"
 		text "BACK_BUTTON"
